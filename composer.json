@@ -1,0 +1,45 @@
+{
+    "name": "gemvc/response-grpc",
+    "description": "gRPC HTTP/2 length-prefixed Protobuf response package for GEMVC implementing gemvc/response-contracts.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["gemvc", "grpc", "protobuf", "http2", "response", "openswoole", "frankenphp"],
+    "authors": [
+        {
+            "name": "Ali Khorsandfard",
+            "homepage": "https://www.gemvc.de"
+        }
+    ],
+    "homepage": "https://github.com/gemvc/response-grpc",
+    "support": {
+        "issues": "https://github.com/gemvc/response-grpc/issues",
+        "source": "https://github.com/gemvc/response-grpc"
+    },
+    "require": {
+        "php": ">=8.2",
+        "gemvc/response-contracts": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gemvc\\Response\\Grpc\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gemvc\\Response\\Grpc\\Tests\\": "tests/"
+        }
+    },
+    "archive": {
+        "exclude": ["/tests", "/.github", "/.phpunit.cache", "/.phpunit.result.cache", "/phpunit.xml", "/phpstan.neon"]
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "test": "phpunit --no-coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
